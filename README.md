@@ -42,6 +42,8 @@ npm run deploy
 
 github actions deploys on push to `master` / `main` when `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets are set.
 
+successful deploys are recorded on the github `production` environment with the url [https://whatthefuckislukaslisteningto.online/](https://whatthefuckislukaslisteningto.online/).
+
 the worker is bound to `whatthefuckislukaslisteningto.online` as a custom domain.
 
 ## license
