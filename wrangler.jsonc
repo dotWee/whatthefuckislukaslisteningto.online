@@ -3,6 +3,7 @@
   "name": "whatthefuckislukaslisteningto-online",
   "main": "src/index.ts",
   "compatibility_date": "2026-10-14",
+  "preview_urls": true,
   "observability": {
     "enabled": true,
     "traces": {
